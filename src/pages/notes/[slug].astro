@@ -28,7 +28,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
   description={note.data.description}
   jsonLd={articleSchema(
     siteUrl,
-    `/notes/${note.slug}`,
+    `/notes/${note.slug}/`,
     note.data.title,
     note.data.description,
     note.data.pubDate,
@@ -36,7 +36,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
 >
   <article class="note-page">
     <div class="note-shell">
-      <a class="back-link" href="/notes">← Notes</a>
+      <a class="back-link" href="/notes/">← Notes</a>
       <header>
         <p class="annotation note-topics">{note.data.topics.join(" · ")}</p>
         <h1>{note.data.title}</h1>

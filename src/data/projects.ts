@@ -1,11 +1,11 @@
 // Canonical display order of the work index.
 export const projectOrder = [
   "linetracker",
-  "tender-scanner",
-  "ehzzo",
-  "nct",
   "swap-fm",
   "finrelay",
+  "nct",
+  "tender-scanner",
+  "ehzzo",
   "transkop",
 ] as const;
 

@@ -19,9 +19,9 @@ const title = Astro.props.title ?? siteConfig.defaultTitle;
 const description = Astro.props.description ?? siteConfig.description;
 const pageTitle = title.includes("Aleksandar")
   ? title
-  : `${title} | Aleksandar Novakovic`;
+  : `${title} · ${siteConfig.defaultTitle}`;
 const imageUrl = new URL(siteConfig.ogImage, site).toString();
-const imageAlt = `${siteConfig.shortName} - Full-stack engineer. Production systems in TypeScript and C#/.NET.`;
+const imageAlt = `${siteConfig.shortName} · Senior Software Engineer | AI-native. Production systems in C#/.NET and TypeScript.`;
 const jsonLd = Astro.props.jsonLd;
 ---
 

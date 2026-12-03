@@ -18,12 +18,12 @@ const wordmark = `A.${person.name.split(" ")[1].toUpperCase()}`;
             href={item.href}
             class:list={[
               "nav-link",
-              pathname === item.href || pathname.startsWith(`${item.href}/`)
+              (item.href === "/" ? pathname === "/" : pathname.startsWith(item.href))
                 ? "nav-link-active"
                 : "",
             ]}
             aria-current={
-              pathname === item.href || pathname.startsWith(`${item.href}/`)
+              (item.href === "/" ? pathname === "/" : pathname.startsWith(item.href))
                 ? "page"
                 : undefined
             }

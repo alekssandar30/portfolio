@@ -19,6 +19,8 @@ const projects = defineCollection({
     location: z.string().optional(),
     startYear: z.number().optional(),
     endYear: z.number().optional(),
+    // Display period, e.g. "Feb 2023 – Nov 2024". Takes precedence over years.
+    period: z.string().optional(),
     links: z
       .object({
         website: z.string().url().optional(),

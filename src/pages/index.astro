@@ -24,7 +24,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
     <div class="shell-bleed">
       <p class="hero-eyebrow annotation">
         <span class="dot" aria-hidden="true"></span>
-        Full-stack engineer · 45.2671° N, 19.8335° E
+        {person.title} · 45.2671° N, 19.8335° E
       </p>
       <h1 class="hero-name display-heading">
         <span class="hero-line"><span>Aleksandar</span></span>
@@ -58,14 +58,15 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
 
     <div class="hero-meta shell-bleed">
       <p class="hero-desc kw-group">
-        Production systems in
-        <span class="kw-scan" style="--kd: 1400ms">TypeScript</span> and
-        <span class="kw-scan" style="--kd: 1580ms">C#/.NET</span> - industrial
-        software, banking and e-health, built to survive contact with reality.
+        7+ years building production systems for banking, healthcare, fintech
+        and industrial clients. I own features end to end, from data model to
+        screens, with my deepest experience in
+        <span class="kw-scan" style="--kd: 1400ms">C#/.NET</span>, and I work
+        <span class="kw-scan" style="--kd: 1580ms">AI-native</span>.
       </p>
       <div class="hero-actions">
-        <a href="/work" class="action action-primary">Explore work</a>
-        <a href="/contact" class="action action-secondary">Contact</a>
+        <a href="/work/" class="action action-primary">Explore work</a>
+        <a href="/contact/" class="action action-secondary">Contact</a>
       </div>
     </div>
   </section>
@@ -75,8 +76,8 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
       <SectionIntro
         class="reveal"
         eyebrow="Selected work"
-        title="Production systems in complex domains."
-        text="A selection of public and responsibly anonymized engineering work across industrial software, banking, healthcare and product teams."
+        title="Production systems, owned end to end."
+        text="An industrial operations platform used by about 1,000 people, a podcast-marketing startup's first paying clients, payment flows and a white-label design system, and a bank's daily workbench."
       />
       <div class="project-index">
         {
@@ -85,7 +86,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
           ))
         }
       </div>
-      <a class="text-link section-link reveal" href="/work">
+      <a class="text-link section-link reveal" href="/work/">
         View all work <span class="link-arrow" aria-hidden="true">→</span>
       </a>
     </div>
@@ -95,9 +96,9 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
     <div class="container-shell">
       <SectionIntro
         class="reveal"
-        eyebrow="Capabilities"
-        title="Engineering across the product stack."
-        text="The useful work often happens between layers: application behavior, APIs, data, permissions and production constraints shape one another."
+        eyebrow="Approach"
+        title="From data model to the screens people use."
+        text="I work AI-native, using agents to explore, plan, implement and verify. That lets me move quickly across stacks while I stay accountable for architecture, security and correctness."
       />
       <div class="reveal reveal-d1">
         <EngineeringSystem />
@@ -110,8 +111,8 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
       <SectionIntro
         class="reveal"
         eyebrow="Experience"
-        title="Different domains, serious constraints."
-        text="More than seven years working in existing production systems where reliability, domain understanding and careful delivery matter."
+        title="7+ years, since June 2019."
+        text="Long-term engagements through my company, mBIT Solutions, embedded in client teams in Europe and the US, alongside my role at CAM Engineering in Novi Sad."
       />
       <div class="reveal reveal-d1">
         <ExperienceTimeline />
@@ -123,9 +124,9 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
     <div class="container-shell split-layout">
       <SectionIntro
         class="reveal"
-        eyebrow="Technology"
-        title="A production stack centered on TypeScript and C#/.NET."
-        text="Frameworks are tools inside broader systems of application behavior, APIs, data and long-term maintenance."
+        eyebrow="Skills"
+        title="Deepest in C#/.NET, at home across the stack."
+        text="Backend, data, frontend, infrastructure and AI, in the domains I have shipped for."
       />
       <div class="reveal reveal-d1">
         <TechStack />
@@ -148,18 +149,18 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
       <div class="about-copy reveal reveal-d1">
         <p class="annotation">About</p>
         <h2 class="display-heading">
-          Independent engineering through my agency {person.company}.
+          Contracting through my company, {person.company}.
         </h2>
         <p>
-          I am a full-stack software engineer from Novi Sad, working with
-          companies as an independent B2B contractor. I join existing product
-          and engineering teams for project-based and longer-term engagements.
+          I work as a B2B contractor, embedded in client teams on long-term
+          engagements, and own features from the data model and service design
+          to the screens people use every day.
         </p>
         <div class="about-links">
-          <a class="text-link" href="/about">
+          <a class="text-link" href="/about/">
             More about me <span class="link-arrow" aria-hidden="true">→</span>
           </a>
-          <a class="text-link" href="/contact">
+          <a class="text-link" href="/contact/">
             Contact <span class="link-arrow" aria-hidden="true">→</span>
           </a>
         </div>
@@ -172,10 +173,10 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
       <div class="reveal">
         <p class="annotation">Contact</p>
         <h2 class="display-heading">
-          Available for B2B software engineering engagements.
+          Need an engineer who owns it end to end?
         </h2>
       </div>
-      <a href="/contact" class="action action-primary reveal reveal-d1">
+      <a href="/contact/" class="action action-primary reveal reveal-d1">
         Start a conversation
       </a>
     </div>

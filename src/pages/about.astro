@@ -9,7 +9,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
 
 <BaseLayout
   title="About"
-  description="About Aleksandar Novakovic, full-stack software engineer."
+  description="About Aleksandar Novakovic, senior software engineer working AI-native: 7+ years building production systems for banking, healthcare, fintech and industrial clients, deepest in C#/.NET."
   jsonLd={[personSchema(siteUrl), professionalServiceSchema(siteUrl)]}
 >
   <section class="page-section">
@@ -20,7 +20,7 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
           <p class="annotation head-meta">Novi Sad · 45.2671° N, 19.8335° E</p>
         </div>
         <h1 class="display-heading">
-          Software engineering for production systems.
+          Senior software engineer, AI-native.
         </h1>
       </header>
 
@@ -34,14 +34,14 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
               height="256"
             />
             <figcaption class="trace-annotation">
-              {person.name} - {person.location}
+              {person.name} · {person.location}
             </figcaption>
           </figure>
 
           <dl class="profile-facts">
             <div>
               <dt class="trace-annotation">Engagement</dt>
-              <dd>Independent B2B contractor through my agency {person.company}</dd>
+              <dd>B2B contractor through my company {person.company}</dd>
             </div>
             <div>
               <dt class="trace-annotation">Education</dt>
@@ -64,35 +64,33 @@ const siteUrl = Astro.site?.toString() ?? siteConfig.url;
         <div class="profile-copy">
           <p>
             I am Aleksandar Novakovic, a full-stack software engineer from Novi
-            Sad, Serbia, working independently through my agency mBIT Solutions.
+            Sad, Serbia, with 7+ years building production systems for banking,
+            healthcare, fintech and industrial clients in Europe and the US.
           </p>
           <p>
-            Over the past seven-plus years I have worked on production software
-            across frontend and backend systems, primarily using TypeScript,
-            C#/.NET, Angular, React and Node.js.
-          </p>
-          <p>
-            My experience spans enterprise applications, financial systems,
-            banking, industrial and construction software, e-health platforms
-            and startup products.
-          </p>
-          <p>
-            I usually work inside existing engineering teams where the challenge
-            is understanding an established system, navigating its constraints,
-            improving architecture where it matters and delivering features
-            without destabilizing production.
+            I own features end to end, from data model and service design to
+            the screens people use every day, with my deepest experience in
+            C#/.NET. That has meant an offline-capable field app backend and a
+            multi-tenant vendor portal for an industrial plant construction
+            group, payment flows and a white-label design system for a payments
+            provider, data-heavy views for a podcast-marketing startup, and a
+            bank's daily workbench.
           </p>
           <p class="kw-group">
-            My workflow has increasingly become
-            <span class="kw-scan">AI-native</span>. I use coding agents for
-            codebase exploration, implementation planning, research,
-            refactoring and development while keeping architecture,
-            verification and engineering decisions under explicit control.
+            I work <span class="kw-scan">AI-native</span>, using agents to
+            explore, plan, implement and verify. That lets me move quickly
+            across stacks while I stay accountable for architecture, security
+            and correctness. I wrote about how I keep that accountability in
+            <a class="text-link" href="/notes/staying-attached-to-code/"
+              >Staying attached to code you didn't write</a
+            >.
           </p>
           <p>
-            I care less about particular frameworks than about building software
-            that remains understandable, maintainable and useful after it
-            reaches production.
+            I contract through my company, mBIT Solutions, embedded in client
+            teams on long-term engagements. mBIT also builds its own product,
+            <a class="text-link" href="/work/tender-scanner/">TenderScanner</a>,
+            a tender-intelligence SaaS for public procurement in Serbia and
+            Bosnia and Herzegovina.
           </p>
         </div>
       </div>

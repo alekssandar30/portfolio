@@ -1,10 +1,10 @@
 export const person = {
   name: "Aleksandar Novakovic",
-  title: "Full-Stack Software Engineer",
+  title: "Senior Software Engineer | AI-native",
   location: "Novi Sad, Serbia",
   company: "mBIT Solutions",
   positioning:
-    "TypeScript, C#/.NET, production web systems and AI-native engineering.",
+    "Full-stack software engineer with 7+ years building production systems for banking, healthcare, fintech and industrial clients in Europe and the US.",
   emailLabel: "sale.novakovic97@gmail.com",
   emailHref: "mailto:sale.novakovic97@gmail.com",
   links: {

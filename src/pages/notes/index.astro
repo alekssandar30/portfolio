@@ -12,7 +12,7 @@ const notes = (await getCollection("notes"))
 
 <BaseLayout
   title="Notes"
-  description="Technical notes on full-stack engineering, .NET, TypeScript and AI-native software workflows."
+  description="Technical notes on modernizing production systems, architecture, .NET, TypeScript and engineering with coding agents."
 >
   <section class="page-section">
     <div class="container-shell">
@@ -27,14 +27,14 @@ const notes = (await getCollection("notes"))
           Notes on software systems and engineering workflow.
         </h1>
         <p class="page-lede">
-          TypeScript, .NET, architecture, modernization and AI-native software
-          delivery.
+          Modernization, architecture, .NET, TypeScript and working with
+          coding agents without losing track of your own system.
         </p>
       </header>
       <div class="notes-list">
         {
           notes.map((note, index) => (
-            <a class="note-row" href={`/notes/${note.slug}`}>
+            <a class="note-row" href={`/notes/${note.slug}/`}>
               <span class="note-index">
                 {String(index + 1).padStart(2, "0")}
               </span>

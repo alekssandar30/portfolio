@@ -1,14 +1,41 @@
 ---
-import { industries } from "@/data/industries";
+import { trackRecord } from "@/data/track-record";
 ---
 
 <ol class="experience-list">
   {
-    industries.map((industry, index) => (
-      <li>
+    trackRecord.map((role, index) => (
+      <li class="role">
         <span class="industry-index">{String(index + 1).padStart(2, "0")}</span>
-        <h3>{industry.name}</h3>
-        <p>{industry.projects.join(" · ")}</p>
+        <div class="role-body">
+          <h3>
+            {role.title} <span class="role-at">at</span> {role.company}
+          </h3>
+          <p class="role-meta">
+            {role.period}
+            {role.note && <> · {role.note}</>}
+          </p>
+          {role.engagements.length > 0 && (
+            <ul class="engagements">
+              {role.engagements.map((engagement) => (
+                <li>
+                  <span class="engagement-main">
+                    <strong>{engagement.client}</strong> · {engagement.via} ·{" "}
+                    {engagement.role}
+                  </span>
+                  <span class="engagement-period">{engagement.period}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {role.highlights.length > 0 && (
+            <ul class="highlights">
+              {role.highlights.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          )}
+        </div>
       </li>
     ))
   }
@@ -17,13 +44,13 @@ import { industries } from "@/data/industries";
 <style>
   .experience-list {
     display: grid;
-    gap: 2rem;
+    gap: 2.5rem;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  li {
+  .role {
     display: grid;
     grid-template-columns: 2rem minmax(0, 1fr);
     gap: 0.75rem 1rem;
@@ -31,9 +58,15 @@ import { industries } from "@/data/industries";
   }
 
   .industry-index,
-  li p {
+  .role-meta {
     color: var(--muted);
     font-size: 0.8125rem;
+  }
+
+  .role-body {
+    display: grid;
+    gap: 0.5rem;
+    min-width: 0;
   }
 
   h3 {
@@ -43,24 +76,71 @@ import { industries } from "@/data/industries";
     line-height: 1.3;
   }
 
-  li p {
-    grid-column: 2;
-    line-height: 1.6;
+  .role-at {
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  .engagements,
+  .highlights {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+
+  .engagements li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.15rem 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px dashed var(--line, currentColor);
+    color: var(--muted);
+  }
+
+  .engagements li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .engagements strong {
+    color: var(--ink, inherit);
+    font-weight: 600;
+  }
+
+  .engagement-period {
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  .highlights li {
+    position: relative;
+    padding-left: 1rem;
+    color: var(--muted);
+  }
+
+  .highlights li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 0.35rem;
+    height: 0.35rem;
+    background: var(--accent, currentColor);
   }
 
   @media (min-width: 48rem) {
-    li {
-      grid-template-columns: 3rem minmax(16rem, 0.9fr) minmax(12rem, 1.1fr);
+    .role {
+      grid-template-columns: 3rem minmax(0, 1fr);
       gap: 2rem;
     }
 
     h3 {
       font-size: 1.5rem;
-    }
-
-    li p {
-      grid-column: auto;
-      font-size: 0.875rem;
     }
   }
 </style>

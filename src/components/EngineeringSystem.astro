@@ -1,10 +1,10 @@
 ---
 const layers = [
-  { label: "Product UI", detail: "Angular / React" },
-  { label: "Frontend system", detail: "TypeScript / state / integration" },
-  { label: "APIs & services", detail: "C# / .NET / Node" },
-  { label: "Data systems", detail: "SQL Server / PostgreSQL" },
-  { label: "Production", detail: "Azure / Cloudflare / Hetzner" },
+  { label: "Define the problem", detail: "With stakeholders, before any code" },
+  { label: "Model the data", detail: "Schema, tenancy, access rules" },
+  { label: "Design the service", detail: "APIs, jobs, integrations" },
+  { label: "Build the screens", detail: "The UI people use every day" },
+  { label: "Verify and own it", detail: "Security and correctness, in production" },
 ];
 
 const agentSteps = ["Explore", "Plan", "Implement", "Verify"];
@@ -15,14 +15,14 @@ const agentSteps = ["Explore", "Plan", "Implement", "Verify"];
   aria-labelledby="engineering-system-title"
 >
   <header class="system-header">
-    <p class="trace-annotation">System trace / stack</p>
-    <p class="trace-annotation">Connected engineering practice</p>
+    <p class="trace-annotation">How I work / end to end</p>
+    <p class="trace-annotation">Schema to UI</p>
   </header>
 
   <div class="architecture-rail">
     <div class="rail-copy">
-      <h3 id="engineering-system-title">Architecture</h3>
-      <p>Boundaries / contracts / maintainability</p>
+      <h3 id="engineering-system-title">One owner, end to end</h3>
+      <p>From data model and service design to the screens</p>
     </div>
     <div class="architecture-taps" aria-hidden="true">
       {layers.map(() => <i />)}
@@ -44,8 +44,8 @@ const agentSteps = ["Explore", "Plan", "Implement", "Verify"];
 
   <div class="agent-rail">
     <div class="rail-copy">
-      <h3>AI-native engineering</h3>
-      <p>Feedback across the system</p>
+      <h3>Agent-assisted delivery</h3>
+      <p>Agents move fast / AI-generated code gets reviewed</p>
     </div>
     <ol class="agent-flow">
       {
