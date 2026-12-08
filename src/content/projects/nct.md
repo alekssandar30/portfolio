@@ -12,7 +12,6 @@ period: "2020 – present"
 technologies:
   - Angular
   - TypeScript
-  - Java Spring
   - REST APIs
 responsibilities:
   - Rewrote the bank's legacy AngularJS workbench in modern Angular while employees kept using it daily
@@ -25,7 +24,7 @@ outcomes:
 
 NCT, the New Commercial Tool, is the application Crédit Agricole Serbia's commercial staff open in the morning and keep open all day: client records, loans, tasks, opportunities, analytics and client-synthesis views, all in one place instead of scattered across systems.
 
-I've been on the project since 2020, as an engineer at CAM Engineering in Novi Sad, on the frontend side throughout. The first major chapter was a full rewrite of the legacy AngularJS application to modern Angular, carried out while the bank's employees kept using it daily, and I have since upgraded the codebase to Angular 15. From there I was involved in almost every release: feature work around loan handling, opportunity creation and editing, client synthesis and task workflows, against a Java Spring backend I didn't own but had to integrate with cleanly.
+I've been on the project since 2020, as an engineer at CAM Engineering in Novi Sad, on the frontend side throughout. The first major chapter was a full rewrite of the legacy AngularJS application to modern Angular, carried out while the bank's employees kept using it daily, and I have since upgraded the codebase to Angular 15. From there I was involved in almost every release: feature work around loan handling, opportunity creation and editing, client synthesis and task workflows, against a backend I didn't own but had to integrate with cleanly.
 
 Alongside the main application I built its admin counterpart, the tool the bank uses to manage permissions and customize NCT itself, which is its own exercise in modelling who may see and do what in an enterprise banking product.
 

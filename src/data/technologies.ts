@@ -19,7 +19,6 @@ export const technologyGroups = [
       "Multi-tenancy",
       "Entra ID",
       "Node.js",
-      "Java Spring",
     ],
   },
   {
@@ -28,8 +27,6 @@ export const technologyGroups = [
       "SQL Server",
       "PostgreSQL",
       "SQL",
-      "Import/export pipelines",
-      "Large-file processing",
     ],
   },
   {

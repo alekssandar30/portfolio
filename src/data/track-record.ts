@@ -48,7 +48,7 @@ export const trackRecord = [
     highlights: [
       "Engineer on NCT, Crédit Agricole Serbia's daily workbench for bank employees, since 2020.",
       "Developed a content management system for one of the largest banks in Serbia.",
-      "Built web services in .NET Core and Java Spring and user interfaces in React.",
+      "Built web services in .NET Core and user interfaces in React.",
     ],
   },
 ] as const;
